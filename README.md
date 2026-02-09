@@ -34,6 +34,10 @@ let
     ;
   inherit (import-flake {
     src = ./.;
+    overrides = {
+      # use e.g. your own nixpkgs instance `pkgs` as an inputs:
+      # nixpkgs = pkgs.path;
+    };
   }) inputs;
 in
 {
